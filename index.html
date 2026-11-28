@@ -7,8 +7,6 @@
 <link rel="icon" href="/favicon.ico" sizes="any">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <meta name="description" content="Sonic Diaries is the instrumental guitar project of Julien Carayon. Listen on Bandcamp, Spotify, Apple Music and YouTube.">
-<!-- TEMPORAIRE : empêche Google d'indexer la page tant qu'elle n'est pas finie. À RETIRER le jour du lancement officiel -->
-<meta name="robots" content="noindex, nofollow">
 <link rel="alternate" hreflang="en" href="https://sonicdiaries.com/">
 <link rel="alternate" hreflang="fr" href="https://sonicdiaries.com/fr/">
 <link rel="alternate" hreflang="x-default" href="https://sonicdiaries.com/">
@@ -240,6 +238,90 @@ main{overflow-x:clip}
 .toast{position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);background:var(--gold);color:#111;font-size:.88rem;font-weight:500;padding:10px 18px;border-radius:3px;opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:20;box-shadow:0 8px 24px rgba(0,0,0,.5)}
 .toast.on{opacity:1;transform:translate(-50%,0)}
 </style>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "WebSite",
+   "@id": "https://sonicdiaries.com/#website",
+   "url": "https://sonicdiaries.com/",
+   "name": "Sonic Diaries",
+   "inLanguage": "en"
+  },
+  {
+   "@type": "MusicGroup",
+   "@id": "https://sonicdiaries.com/#artist",
+   "name": "Julien Carayon",
+   "alternateName": "Sonic Diaries",
+   "url": "https://sonicdiaries.com/",
+   "description": "Sonic Diaries is the independent instrumental guitar project of Julien Carayon: instrumental rock, progressive metal and a touch of fusion.",
+   "genre": [
+    "Instrumental rock",
+    "Progressive metal",
+    "Fusion"
+   ],
+   "image": "https://sonicdiaries.com/img/og-banner.jpg",
+   "email": "contact@sonicdiaries.com",
+   "foundingLocation": {
+    "@type": "Place",
+    "name": "France"
+   },
+   "sameAs": [
+    "https://julien-carayon.bandcamp.com",
+    "https://open.spotify.com/artist/27TAzzGmpJ8daUuZbbUHwj",
+    "https://music.apple.com/artist/julien-carayon/255318041",
+    "https://www.youtube.com/user/JulienCarayon",
+    "https://www.instagram.com/juliencarayonmusic/",
+    "https://www.facebook.com/julien.carayon.9",
+    "https://buymeacoffee.com/juliencarayon"
+   ],
+   "track": [
+    {
+     "@type": "MusicRecording",
+     "name": "Ghost Reverie",
+     "url": "https://julien-carayon.bandcamp.com/album/ghost-reverie",
+     "byArtist": {
+      "@id": "https://sonicdiaries.com/#artist"
+     }
+    },
+    {
+     "@type": "MusicRecording",
+     "name": "Brand New Day",
+     "url": "https://julien-carayon.bandcamp.com/track/brand-new-day",
+     "byArtist": {
+      "@id": "https://sonicdiaries.com/#artist"
+     }
+    },
+    {
+     "@type": "MusicRecording",
+     "name": "Great Plains Crusher",
+     "url": "https://julien-carayon.bandcamp.com/track/great-plains-crusher",
+     "byArtist": {
+      "@id": "https://sonicdiaries.com/#artist"
+     }
+    },
+    {
+     "@type": "MusicRecording",
+     "name": "Neon Eclipse",
+     "url": "https://julien-carayon.bandcamp.com/track/neon-eclipse",
+     "byArtist": {
+      "@id": "https://sonicdiaries.com/#artist"
+     }
+    },
+    {
+     "@type": "MusicRecording",
+     "name": "Solar Overdrive",
+     "url": "https://julien-carayon.bandcamp.com/track/solar-overdrive",
+     "byArtist": {
+      "@id": "https://sonicdiaries.com/#artist"
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
 </head>
 <body data-copied="Link copied!">
 
@@ -307,7 +389,7 @@ main{overflow-x:clip}
       <article class="car-item card-rel" id="ghost-reverie">
         <a class="cov" href="https://julien-carayon.bandcamp.com/album/ghost-reverie" target="_blank" rel="noopener"><img src="img/ghost-reverie.webp" alt="Ghost Reverie - cover art" width="800" height="800"></a>
         <h3>Ghost Reverie <span class="new">New</span></h3>
-        <div class="meta">November 2026 · 80 BPM</div>
+        <div class="meta">November 2026</div>
         <p class="desc">A slow, haunting instrumental.</p>
         <a class="btn primary full" href="https://julien-carayon.bandcamp.com/album/ghost-reverie" target="_blank" rel="noopener">Buy on Bandcamp</a>
         <div class="minis"><a class="btn sm" href="https://open.spotify.com/album/0m8hArmhZpLmwbf4oOlnYf" target="_blank" rel="noopener">Spotify</a><a class="btn sm" href="https://music.apple.com/album/ghost-reverie-single/6832980378" target="_blank" rel="noopener">Apple Music</a><button class="btn sm share" type="button" data-share="ghost-reverie" data-title="Ghost Reverie by Julien Carayon" aria-label="Share Ghost Reverie"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="18" cy="5" r="2.8" fill="currentColor"/><circle cx="6" cy="12" r="2.8" fill="currentColor"/><circle cx="18" cy="19" r="2.8" fill="currentColor"/><path d="M8.4 10.7l7.2-4.2M8.4 13.3l7.2 4.2" fill="none" stroke="currentColor" stroke-width="2.2"/></svg></button></div>
@@ -318,7 +400,7 @@ main{overflow-x:clip}
       <article class="car-item card-rel" id="brand-new-day">
         <a class="cov" href="https://julien-carayon.bandcamp.com/track/brand-new-day" target="_blank" rel="noopener"><img src="img/brand-new-day.webp" alt="Brand New Day - cover art" width="800" height="800"></a>
         <h3>Brand New Day</h3>
-        <div class="meta">September 2026 · 120 BPM</div>
+        <div class="meta">September 2026</div>
         <p class="desc">Clean guitar tones, generous chorus and a subtle nod to the 80s. A way to make summer last a little longer.</p>
         <a class="btn primary full" href="https://julien-carayon.bandcamp.com/track/brand-new-day" target="_blank" rel="noopener">Buy on Bandcamp</a>
         <div class="minis"><a class="btn sm" href="https://open.spotify.com/track/1dd7WD7pOn3Zkb4px7WvAE" target="_blank" rel="noopener">Spotify</a><a class="btn sm" href="https://music.apple.com/album/brand-new-day/6815893532?i=6815893533" target="_blank" rel="noopener">Apple Music</a><button class="btn sm share" type="button" data-share="brand-new-day" data-title="Brand New Day by Julien Carayon" aria-label="Share Brand New Day"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="18" cy="5" r="2.8" fill="currentColor"/><circle cx="6" cy="12" r="2.8" fill="currentColor"/><circle cx="18" cy="19" r="2.8" fill="currentColor"/><path d="M8.4 10.7l7.2-4.2M8.4 13.3l7.2 4.2" fill="none" stroke="currentColor" stroke-width="2.2"/></svg></button></div>
@@ -329,7 +411,7 @@ main{overflow-x:clip}
       <article class="car-item card-rel" id="great-plains-crusher">
         <a class="cov" href="https://julien-carayon.bandcamp.com/track/great-plains-crusher" target="_blank" rel="noopener"><img src="img/great-plains-crusher.webp" alt="Great Plains Crusher - cover art" width="800" height="800"></a>
         <h3>Great Plains Crusher</h3>
-        <div class="meta">July 2026 · 94 BPM</div>
+        <div class="meta">July 2026</div>
         <p class="desc">A skull-faced locomotive crushing everything in its path: heavy classic-metal riffs and a train whistle played on guitar.</p>
         <a class="btn primary full" href="https://julien-carayon.bandcamp.com/track/great-plains-crusher" target="_blank" rel="noopener">Buy on Bandcamp</a>
         <div class="minis"><a class="btn sm" href="https://open.spotify.com/album/3f8tZWjpGnp5gIvIA30TYL" target="_blank" rel="noopener">Spotify</a><a class="btn sm" href="https://music.apple.com/album/great-plains-crusher/6790552117?i=6790552119" target="_blank" rel="noopener">Apple Music</a><button class="btn sm share" type="button" data-share="great-plains-crusher" data-title="Great Plains Crusher by Julien Carayon" aria-label="Share Great Plains Crusher"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="18" cy="5" r="2.8" fill="currentColor"/><circle cx="6" cy="12" r="2.8" fill="currentColor"/><circle cx="18" cy="19" r="2.8" fill="currentColor"/><path d="M8.4 10.7l7.2-4.2M8.4 13.3l7.2 4.2" fill="none" stroke="currentColor" stroke-width="2.2"/></svg></button></div>
@@ -340,7 +422,7 @@ main{overflow-x:clip}
       <article class="car-item card-rel" id="neon-eclipse">
         <a class="cov" href="https://julien-carayon.bandcamp.com/track/neon-eclipse" target="_blank" rel="noopener"><img src="img/neon-eclipse.webp" alt="Neon Eclipse - cover art" width="800" height="800" loading="lazy"></a>
         <h3>Neon Eclipse</h3>
-        <div class="meta">May 2026 · 106 BPM</div>
+        <div class="meta">May 2026</div>
         <p class="desc">A hypnotic journey through cosmic shadows, floating pads and a delay-soaked outro.</p>
         <a class="btn primary full" href="https://julien-carayon.bandcamp.com/track/neon-eclipse" target="_blank" rel="noopener">Buy on Bandcamp</a>
         <div class="minis"><a class="btn sm" href="https://open.spotify.com/album/5Cb5xdnmAzOR8MT6tEerLu" target="_blank" rel="noopener">Spotify</a><a class="btn sm" href="https://music.apple.com/album/neon-eclipse/1896455429?i=6767278148" target="_blank" rel="noopener">Apple Music</a><button class="btn sm share" type="button" data-share="neon-eclipse" data-title="Neon Eclipse by Julien Carayon" aria-label="Share Neon Eclipse"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="18" cy="5" r="2.8" fill="currentColor"/><circle cx="6" cy="12" r="2.8" fill="currentColor"/><circle cx="18" cy="19" r="2.8" fill="currentColor"/><path d="M8.4 10.7l7.2-4.2M8.4 13.3l7.2 4.2" fill="none" stroke="currentColor" stroke-width="2.2"/></svg></button></div>
@@ -351,7 +433,7 @@ main{overflow-x:clip}
       <article class="car-item card-rel" id="solar-overdrive">
         <a class="cov" href="https://julien-carayon.bandcamp.com/track/solar-overdrive" target="_blank" rel="noopener"><img src="img/solar-overdrive.webp" alt="Solar Overdrive - cover art" width="800" height="800" loading="lazy"></a>
         <h3>Solar Overdrive</h3>
-        <div class="meta">March 2026 · 184 BPM</div>
+        <div class="meta">March 2026</div>
         <p class="desc">A fast-paced instrumental rock track with jazzy touches, evoking open roads, sunshine and freedom.</p>
         <a class="btn primary full" href="https://julien-carayon.bandcamp.com/track/solar-overdrive" target="_blank" rel="noopener">Buy on Bandcamp</a>
         <div class="minis"><a class="btn sm" href="https://open.spotify.com/track/0WcYCU5DG191Vq0CKUwNTv" target="_blank" rel="noopener">Spotify</a><a class="btn sm" href="https://music.apple.com/album/solar-overdrive/1890319196?i=1890319198" target="_blank" rel="noopener">Apple Music</a><button class="btn sm share" type="button" data-share="solar-overdrive" data-title="Solar Overdrive by Julien Carayon" aria-label="Share Solar Overdrive"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="18" cy="5" r="2.8" fill="currentColor"/><circle cx="6" cy="12" r="2.8" fill="currentColor"/><circle cx="18" cy="19" r="2.8" fill="currentColor"/><path d="M8.4 10.7l7.2-4.2M8.4 13.3l7.2 4.2" fill="none" stroke="currentColor" stroke-width="2.2"/></svg></button></div>
